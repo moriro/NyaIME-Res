@@ -1,0 +1,130 @@
+# NyaIME 分类词库商店索引（按需下载）
+index_version: 1
+dictionaries:
+  - id: builtin_anime
+    file: cell_builtin_anime.dict.yaml
+    size: 36643
+    sha256: 0d48a7a07800582c94b50a99728cc7725e8c0c8c78b14cf3260b6275dd0149c5
+  - id: builtin_arknights
+    file: cell_builtin_arknights.dict.yaml
+    size: 208020
+    sha256: 061ce973a1814b8a4df2984ff0c5ba90887f6bc2f5352e0974efa4af53806437
+  - id: builtin_bluearchive
+    file: cell_builtin_bluearchive.dict.yaml
+    size: 12940
+    sha256: d5f1ea322c52e8689b802339039477875de1324fe76c34e00564169aa6eda21b
+    english_file: cell_builtin_bluearchive.en.txt
+    english_size: 1024
+    english_sha256: 79f72dfafdb0059c2b2d7a6221a09f3cd93214d62e1e36501ae0c5145ddbe3a2
+  - id: builtin_cs2
+    file: cell_builtin_cs2.dict.yaml
+    size: 22329
+    sha256: 45741f17346a1493a8417e06d97477183fa41077805262540427cf9647f284b2
+    english_file: cell_builtin_cs2.en.txt
+    english_size: 2896
+    english_sha256: 22c40fb26d75fdce39a49949a0509233ef0e6ef213ae238daae68d980a471ec1
+  - id: builtin_dota2
+    file: cell_builtin_dota2.dict.yaml
+    size: 51874
+    sha256: e8c4c07ebb66615ad8bf6f063c1cc2022946e4d509e2459741d6a65d477910df
+    english_file: cell_builtin_dota2.en.txt
+    english_size: 6161
+    english_sha256: ef6c3fb6833796e014abb412b8468bd4f5894db14b07a16f5b7d893ef6bd96a5
+  - id: builtin_endfield
+    file: cell_builtin_endfield.dict.yaml
+    size: 12972
+    sha256: f72a909f193c9d58bfe44519dbd7cc182a883f636809717a2d3b1859fbe4eb52
+    english_file: cell_builtin_endfield.en.txt
+    english_size: 235
+    english_sha256: 656f0c6f7380811214f71f657db7ddd5e7e7d8d699c0ca23c6502edda07715c7
+  - id: builtin_gacha
+    file: cell_builtin_gacha.dict.yaml
+    size: 12302
+    sha256: 09894a09d78d721e163693db86a44ae2c2b0299d14c2a51d0dbea8e7f38f6720
+    english_file: cell_builtin_gacha.en.txt
+    english_size: 1285
+    english_sha256: 139647202f2a3dc9d8275f7b46349975284d9e1e8e9e0b01e2417ec506713e9a
+  - id: builtin_genshin
+    file: cell_builtin_genshin.dict.yaml
+    size: 16343
+    sha256: 0b0afa6ee94ce5bdb0b574a66da6bbe5da2f9570abfd1c5a1751bf01e99a01e1
+    english_file: cell_builtin_genshin.en.txt
+    english_size: 1373
+    english_sha256: 67e52cc976cc00cc3585256cbce5a16b16680825e8caf48c1a4656a3307e341c
+  - id: builtin_honkai3
+    file: cell_builtin_honkai3.dict.yaml
+    size: 14711
+    sha256: 17dc709265c4eda4889a66b4ea72c23b87eddf594216678ac8b187b6a193e0a7
+    english_file: cell_builtin_honkai3.en.txt
+    english_size: 1573
+    english_sha256: 9bd1112cf4a3403a9bf1e592a471f0d5e35816893592f12ffaf8bf98dfdb8a5d
+  - id: builtin_hsr
+    file: cell_builtin_hsr.dict.yaml
+    size: 14191
+    sha256: fef69a6e339e02e8ec3abf702f398f76e6351b7481a8828aee163b70952acd42
+    english_file: cell_builtin_hsr.en.txt
+    english_size: 858
+    english_sha256: cbf2a4f2bc402204b43970dc83a4f0a993339cbde67c07a6ecd95505c224709e
+  - id: builtin_llm
+    file: cell_builtin_llm.dict.yaml
+    size: 44846
+    sha256: 459ba13c0b277bd5585d84a414e8f6b358d7a125b1d124b9bed00d5be10fc20b
+    english_file: cell_builtin_llm.en.txt
+    english_size: 3842
+    english_sha256: aad4373a02f45674b8f3155a86e8e42a1b4ae1e2a63b48dd586bae29fde7ccb5
+  - id: builtin_math
+    file: cell_builtin_math.dict.yaml
+    size: 85312
+    sha256: dcc513f3b9940898d8a181a041e92a0ba5c4150a64035477e91c097bd91fe373
+    english_file: cell_builtin_math.en.txt
+    english_size: 2754
+    english_sha256: f7a3352024bdf1cbe80968bf46b8c4136d2097e76d5795d1a4931388ad73f5ad
+  - id: builtin_ml
+    file: cell_builtin_ml.dict.yaml
+    size: 72115
+    sha256: 5d68dd5a57579245d89b90d365ad9b4d10aaf19dcd8825794bb07f6a472eb274
+    english_file: cell_builtin_ml.en.txt
+    english_size: 6024
+    english_sha256: 9c853feccec251383511e2f9adcb1ff7399855e3035ee395624f66842a42dbee
+  - id: builtin_movie
+    file: cell_builtin_movie.dict.yaml
+    size: 48367
+    sha256: 783f97b250d24665fa76b609bb9352689a9aae5abfa688ab9a9a4744323cffbd
+    english_file: cell_builtin_movie.en.txt
+    english_size: 4436
+    english_sha256: e3c5c18814fd867fc69d5f6ea1b6dbe92a0d62305ea91285e969467f79ceb94b
+  - id: builtin_onmyoji
+    file: cell_builtin_onmyoji.dict.yaml
+    size: 10664
+    sha256: b6315ad3d86987829376e109715ad2aa1529be70d017b6ceb7440d9c956cea90
+    english_file: cell_builtin_onmyoji.en.txt
+    english_size: 140
+    english_sha256: 4439209f671eeff280f2e60ea3a837b587bcd6c75aa132116154090f21c172c4
+  - id: builtin_programming
+    file: cell_builtin_programming.dict.yaml
+    size: 56493
+    sha256: 9b1ff15ce640ec05e27cc08b80746eed64fc54583e6f8665f7b12f2774964fe9
+    english_file: cell_builtin_programming.en.txt
+    english_size: 3583
+    english_sha256: 025f7eec1166633b0a013715b282df6b294e1245f92769673259074e2aa07f32
+  - id: builtin_wenshi
+    file: cell_builtin_wenshi.dict.yaml
+    size: 51141
+    sha256: ea6f9efee86b14f41e03d0b7b16f1d01226f3dbaea0ddc536b3df17d5a0eca59
+    english_file: cell_builtin_wenshi.en.txt
+    english_size: 546
+    english_sha256: b225c3479aeac57651b72b7ceb082e23d2d4cd119a5f3e853e3acaf0677adc68
+  - id: builtin_wuwa
+    file: cell_builtin_wuwa.dict.yaml
+    size: 13903
+    sha256: d6232d52361f29faab79a434475b237f6c52633f38d583d409145a11526e45d9
+    english_file: cell_builtin_wuwa.en.txt
+    english_size: 1589
+    english_sha256: eebea44c73a5f111c4294b3a9bc7a9de48b5069e9888f8884bd373fec987c85d
+  - id: builtin_zzz
+    file: cell_builtin_zzz.dict.yaml
+    size: 8927
+    sha256: d8ba595142264f889105b226212f650f9ecb1fd74bdfdb8c36f4b39d87f0a1ce
+    english_file: cell_builtin_zzz.en.txt
+    english_size: 1342
+    english_sha256: 2e21a7db519d1d9461ab4ad1bba4be98535d7d070e51696c74817abe8436943e
